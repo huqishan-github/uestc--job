@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-11-29",
-  "generated_at": "2026-11-29 09:16:50",
+  "generated_at": "2026-11-29 21:04:03",
   "source": "data/jobs.csv",
   "report_mode": "daily_increment",
   "window": {
