@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 02:56:41",
+  "source": "data/jobs.csv",
+  "report_mode": "daily_increment",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2027-01-13",
+    "forward_days": 30
+  },
+  "summary": {
+    "total": 0,
+    "new": 0,
+    "updated": 0,
+    "by_source": {}
+  },
+  "records": []
+}
